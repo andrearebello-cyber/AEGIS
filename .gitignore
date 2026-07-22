@@ -1,0 +1,22 @@
+# Python virtual environment
+backend/venv/
+backend/__pycache__/
+**/__pycache__/
+*.pyc
+
+# Local SQLite databases
+backend/cyber_resilience.db
+*.db
+
+# Node dependencies and build folders
+frontend/node_modules/
+frontend/dist/
+frontend/.oxlintrc.json
+
+# Environment configuration
+.env
+.env.local
+
+# OS Metadata
+.DS_Store
+Thumbs.db
